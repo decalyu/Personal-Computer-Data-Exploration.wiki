@@ -31,7 +31,9 @@ A **library** is a collection of pre-written code that helps programmers complet
 📊 **Seaborn** - Creates visually appealing charts.  
 📉 **Matplotlib** - Makes customizable graphs and plots.  
 
-Libraries save time and reduce errors by providing tested tools. 💡 **Think:** How can these help in AI and data science? 🤔
+Libraries save time and reduce errors by providing tested tools. 
+
+💡 **Think:** How can these help in AI and data science? 🤔
 
 ---
 
