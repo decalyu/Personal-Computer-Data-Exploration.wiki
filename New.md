@@ -30,7 +30,6 @@ A **library** is a collection of pre-written code that helps programmers complet
 📦 **Pandas** - Organizes and processes data (like tables in Excel).  
 📊 **Seaborn** - Creates visually appealing charts.  
 📉 **Matplotlib** - Makes customizable graphs and plots.  
-🔢 **NumPy** - Handles numbers and complex math efficiently.  
 
 Libraries save time and reduce errors by providing tested tools. 💡 **Think:** How can these help in AI and data science? 🤔
 
