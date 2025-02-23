@@ -39,7 +39,7 @@ Libraries save time and reduce errors by providing tested tools.
 
 ## 🔍 **3. Hands-on: Exploring a Real Dataset**
 
-### 🚀 **Step 1: Open Google Colab**
+### 🚀 **Step 1: [Open Google Colab](https://colab.research.google.com)
 
 1️⃣ Open your browser and go to **Google Colab**.\
 2️⃣ Click **+ New notebook**.
