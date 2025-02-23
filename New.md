@@ -1,6 +1,6 @@
-🚀✨ **Workshop 2: 📊 Visualize AI Data!** ✨🚀
+# 🚀✨ **Workshop 2: 📊 Visualize AI Data!** ✨🚀
 
-## 🎯 **Goal**
+# 🎯 **Goal**
 
 📊 Learn how to **clean, analyze, and visualize** real-world datasets using Python tools like Pandas and Seaborn. No prior experience needed—just bring your **curiosity and creativity**! 🚀
 
