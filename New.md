@@ -178,7 +178,7 @@ plt.show()  # Show the graph
 
 ---
 
-## 🏆 **Step 14: Challenge Yourself!**
+## 🏆 **8. Challenge Yourself!**
 
 ### 🤾‍♂️ **Challenge 1: Add More Students**
 📌 **Task:** Modify the dataset by adding at least **two more students** with their **Name, Age, and Score** values.
