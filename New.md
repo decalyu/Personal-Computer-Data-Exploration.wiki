@@ -180,5 +180,26 @@ plt.show()  # Show the graph
 
 ▶ **Click Run (▶) and check the scatter plot to see if older students tend to have higher scores!**
 
-🎉 **Keep exploring AI, and see you at the next workshop!** 
+---
+
+
+## 🎯 7. Wrap-Up & Next Steps
+
+🎉 Congratulations! You learned how to:
+✅ Load a dataset 🔍📂  
+✅ Clean missing values 🧹✨  
+✅ Analyze data using basic statistics 📊  
+✅ Create colorful visualizations 🎨  
+✅ Creating bar charts, scatter plots, and histograms 🎨  
+
+🚀 Next Workshop: Building a Simple AI Model with Data! 🤖
+
+🔗 Additional AI Resources 📚
+- [Google Colab Guide](https://colab.research.google.com/)  
+- [Python for Beginners](https://www.python.org/about/gettingstarted/)  
+- [AI for Kids](https://ai4k12.org/)  
+
+🎉 **You did it! Keep exploring AI, and see you at the next workshop!** 🚀
+
+
 
