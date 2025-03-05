@@ -69,6 +69,10 @@ data
 
 ▶ **Click Run (▶) and check the output!** You will see a small table with missing values (`NaN`).
 
+🎯Challenge: Modify the dataset by adding at least two more students with their Name, Age, and Score values.
+
+💡Extra Tip: Edit the `data = pd.DataFrame({...})` section and include new students.
+###
 ---
 
 ## 🧹 **4. Cleaning the Data**
@@ -175,43 +179,6 @@ plt.show()  # Show the graph
 ### ▶ **Step 13: Run the Code**
 
 ▶ **Click Run (▶) and check the scatter plot to see if older students tend to have higher scores!**
-
----
-
-## 🏆 **8. Challenge Yourself!**
-
-### 🤾‍♂️ **Challenge 1: Add More Students**
-📌 **Task:** Modify the dataset by adding at least **two more students** with their **Name, Age, and Score** values.
-
-💡 **Hint:** Edit the `data = pd.DataFrame({...})` section and include new students.
-
----
-
-### 🤾‍♀️ **Challenge 2: Sort by Age Instead of Score**
-📌 **Task:** Modify the sorting function to arrange students **by Age instead of Score**.
-
-💡 **Hint:** Change the `data.sort_values(...)` function, replacing `"Score"` with `"Age"`.
-
----
-
-### 🤾 **Challenge 3: Change the Scatter Plot Axes**
-📌 **Task:** Modify the scatter plot to visualize **different relationships** between variables.
-
-💡 **Hint:** In `sns.scatterplot(...)`, replace `x=data["Age"]` and `y=data["Score"]` with **different column names** (e.g., `x=data["Name"]`, `y=data["Score"]`).
-
-
-🎉 **Your AI Data Exploration is Complete!** 🚀
-
----
-
-
-🎯 **Next Steps:** Try **customizing the graphs** or **adding new data!**
-
-📚 **Additional AI Resources**
-
-- [Google Colab Guide](https://colab.research.google.com/)
-- [Python for Beginners](https://www.python.org/about/gettingstarted/)
-- [AI for Kids](https://ai4k12.org/)
 
 🎉 **Keep exploring AI, and see you at the next workshop!** 
 
