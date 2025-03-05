@@ -6,6 +6,15 @@
 
 ---
 
+## 📌 What You Will Learn 🧠💡
+
+✅ What datasets are and why they matter 📂  
+✅ How to clean messy data and handle missing values 🧹🔍  
+✅ How to analyze data to find patterns and insights 📈📉  
+✅ How to visualize data using colorful charts 🎨📊  
+✅ Hands-on coding with Google Colab for easy Python use 🚀  
+##
+
 ## 📚 **1. Understanding Datasets 🤔**
 
 ### **What is a Dataset? 📂**
@@ -39,13 +48,17 @@ Libraries save time and reduce errors by providing tested tools.
 
 ## 🔍 **3. Hands-on: Exploring a Real Dataset**
 
-### 🚀 **Step 1: [Open Google Colab](https://colab.research.google.com)
+### **Step 1: [Open Google Colab](https://colab.research.google.com)**
 
 1️⃣ Open your browser and go to **Google Colab**.\
 2️⃣ Click **+ New notebook**.
 
-### 💾 **Step 2: Loading the Dataset**
+---
 
+##  💾 **4. Loading the Dataset**
+
+### **Step 2: Loading the Dataset**
+ 
 1️⃣ Click **+ Code** in the top left to add a new code cell.\
 2️⃣ Copy and paste the following code into the new code cell:
 
@@ -65,7 +78,7 @@ data = pd.DataFrame({
 data
 ```
 
-### ▶ **Step 3: Run the Code**
+###  **Step 3: Run the Code**
 
 ▶ **Click Run (▶) and check the output!** You will see a small table with missing values (`NaN`).
 
@@ -75,9 +88,9 @@ data
 ###
 ---
 
-## 🧹 **4. Cleaning the Data**
+## 🧹 **5. Cleaning the Data**
 
-### 🚀 **Step 4: Add a New Code Cell**
+###  **Step 4: Add a New Code Cell**
 
 1️⃣ Click **+ Code** to add another code cell.\
 2️⃣ Copy and paste the following code:
@@ -90,15 +103,15 @@ data.fillna(data.select_dtypes(include=['number']).mean(), inplace=True)  # Repl
 data  # Display the updated table
 ```
 
-### ▶ **Step 5: Run the Code**
+###  **Step 5: Run the Code**
 
 ▶ **Click Run (▶) and check the output.** Now, there are no missing values! 🎉
 
 ---
 
-## 📊 **5. Analyzing the Data**
+## 📊 **6. Analyzing the Data**
 
-### 🚀 **Step 6: Add a New Code Cell**
+###  **Step 6: Add a New Code Cell**
 
 1️⃣ Click **+ Code** to add another code cell.\
 2️⃣ Copy and paste the following code:
@@ -114,9 +127,9 @@ data.describe()  # This provides mean, min, max, and other useful statistics
 
 ---
 
-## 📊 **6. Sorting Data to Find Top Scores**
+## 📊 **7. Sorting Data to Find Top Scores**
 
-### 🚀 **Step 8: Add a New Code Cell**
+###  **Step 8: Add a New Code Cell**
 
 1️⃣ Click **+ Code** to add another code cell.\
 2️⃣ Copy and paste the following code:
@@ -126,17 +139,17 @@ data.describe()  # This provides mean, min, max, and other useful statistics
 data.sort_values(by="Score", ascending=False)
 ```
 
-### ▶ **Step 9: Run the Code**
+###  **Step 9: Run the Code**
 
 ▶ **Click Run (▶) and see students ranked by their scores!**
 
 ---
 
-## 🎨 **7. Visualizing Data**
+## 🎨 **8. Visualizing Data**
 
 ### 📊 **Bar Chart: Comparing Scores**
 
-### 🚀 **Step 10: Add a New Code Cell**
+###  **Step 10: Add a New Code Cell**
 
 1️⃣ Click **+ Code** to add another code cell.\
 2️⃣ Copy and paste the following code:
@@ -152,7 +165,7 @@ plt.title("Student Scores")  # Add a title to the chart
 plt.show()  # Show the graph
 ```
 
-### ▶ **Step 11: Run the Code**
+###  **Step 11: Run the Code**
 
 ▶ **Click Run (▶) and check the colorful bar chart comparing student scores!**
 
@@ -160,7 +173,7 @@ plt.show()  # Show the graph
 
 ## 📊 **Scatter Plot: Finding Patterns**
 
-### 🚀 **Step 12: Add a New Code Cell**
+###  **Step 12: Add a New Code Cell**
 
 1️⃣ Click **+ Code** to add another code cell.\
 2️⃣ Copy and paste the following code:
@@ -176,14 +189,14 @@ plt.title("Age vs. Score")  # Add a title to the chart
 plt.show()  # Show the graph
 ```
 
-### ▶ **Step 13: Run the Code**
+###  **Step 13: Run the Code**
 
 ▶ **Click Run (▶) and check the scatter plot to see if older students tend to have higher scores!**
 
 ---
 
 
-## 🎯 7. Wrap-Up & Next Steps
+## 🎯 9. Wrap-Up & Next Steps
 
 🎉 Congratulations! You learned how to:
 ✅ Load a dataset 🔍📂  
