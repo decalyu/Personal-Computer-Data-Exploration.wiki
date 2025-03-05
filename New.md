@@ -57,7 +57,7 @@ Libraries save time and reduce errors by providing tested tools.
 
 ##  💾 **4. Loading the Dataset**
 
-### **Step 2: Loading the Dataset**
+### **Step 2: Add a New Code Cell**
  
 1️⃣ Click **+ Code** in the top left to add a new code cell.\
 2️⃣ Copy and paste the following code into the new code cell:
