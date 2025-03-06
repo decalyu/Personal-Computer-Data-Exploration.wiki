@@ -97,6 +97,7 @@ data
 1️⃣ Click **+ Code** to add another code cell.\
 2️⃣ Copy and paste the following code:
 
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67ca0177-bc2c-8011-a31b-58bc14902cff)
 ```python
 # Fill missing values with the column average (only for numeric columns)
 data.fillna(data.select_dtypes(include=['number']).mean(), inplace=True)  # Replace NaN with column averages
@@ -118,6 +119,8 @@ data  # Display the updated table
 1️⃣ Click **+ Code** to add another code cell.\
 2️⃣ Copy and paste the following code:
 
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67ca023e-5cbc-8011-86d4-cf7fd02bb434)
+
 ```python
 # Show basic statistics about the dataset
 data.describe()  # This provides mean, min, max, and other useful statistics
@@ -135,6 +138,8 @@ data.describe()  # This provides mean, min, max, and other useful statistics
 
 1️⃣ Click **+ Code** to add another code cell.\
 2️⃣ Copy and paste the following code:
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67ca02af-6660-8011-8f89-c3657819f14c)
 
 ```python
 # Sort students by their scores in descending order (highest first)
@@ -155,6 +160,8 @@ data.sort_values(by="Score", ascending=False)
 
 1️⃣ Click **+ Code** to add another code cell.\
 2️⃣ Copy and paste the following code:
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67ca0326-b5e0-8011-82ea-59a5b99468bd)
 
 ```python
 # Import visualization libraries
@@ -179,6 +186,8 @@ plt.show()  # Show the graph
 
 1️⃣ Click **+ Code** to add another code cell.\
 2️⃣ Copy and paste the following code:
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67ca03b5-190c-8011-ba85-941b57b25309)
 
 ```python
 # Import visualization libraries
