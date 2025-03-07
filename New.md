@@ -53,6 +53,9 @@ Libraries save time and reduce errors by providing tested tools.
 1️⃣ Open your browser and go to **Google Colab**.\
 2️⃣ Click **+ New notebook**.
 
+✅ If everything went well, you should see a blank Colab notebook, ready for action!
+
+
 ---
 
 ##  💾 **4. Loading the Dataset**
@@ -84,6 +87,9 @@ data
 
 ▶ **Click Run (▶) and check the output!** You will see a small table with missing values (`NaN`).
 
+✅ A small table should pop up with some missing values (NaN).
+
+
 🎯Challenge: Modify the dataset by adding at least two more students with their Name, Age, and Score values.
 
 💡Extra Tip: Edit the `data = pd.DataFrame({...})` section and include new students.
@@ -106,9 +112,13 @@ data.fillna(data.select_dtypes(include=['number']).mean(), inplace=True)  # Repl
 data  # Display the updated table
 ```
 
+
 ###  **Step 5: Run the Code**
 
 ▶ **Click Run (▶) and check the output.** Now, there are no missing values! 🎉
+
+✅ No more NaN values! Everything should now have a meaningful number.
+
 
 ---
 
@@ -130,6 +140,9 @@ data.describe()  # This provides mean, min, max, and other useful statistics
 
 ▶ **Click Run (▶) to see useful insights like average scores and ages.**
 
+
+✅ Expect to see a table with average, min, max, and other useful stats.
+
 ---
 
 ## 📊 **7. Sorting Data to Find Top Scores**
@@ -149,6 +162,8 @@ data.sort_values(by="Score", ascending=False)
 ###  **Step 9: Run the Code**
 
 ▶ **Click Run (▶) and see students ranked by their scores!**
+
+✅ The student with the highest score should now be at the top.
 
 ---
 
@@ -178,6 +193,9 @@ plt.show()  # Show the graph
 
 ▶ **Click Run (▶) and check the colorful bar chart comparing student scores!**
 
+✅ A neat bar chart should appear, making score comparisons much easier.
+
+
 ---
 
 ## 📊 **Scatter Plot: Finding Patterns**
@@ -204,15 +222,21 @@ plt.show()  # Show the graph
 
 ▶ **Click Run (▶) and check the scatter plot to see if older students tend to have higher scores!**
 
+✅ A scatter plot should pop up, showing if older students tend to score higher.
+
 ---
 
 
 ## 🎯 9. Wrap-Up & Next Steps
 
 🎉 Congratulations! You learned how to:
+
 ✅ Load a dataset 🔍📂
+
 ✅ Clean missing values 🧹✨
+
 ✅ Analyze data using basic statistics 📊
+
 ✅ Create colorful visualizations 🎨
 
 🚀 Next Workshop: Building a Simple AI Model with Data! 🤖
