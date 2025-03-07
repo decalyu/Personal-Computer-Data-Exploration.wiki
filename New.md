@@ -210,11 +210,10 @@ plt.show()  # Show the graph
 ## 🎯 9. Wrap-Up & Next Steps
 
 🎉 Congratulations! You learned how to:
-✅ Load a dataset 🔍📂  
-✅ Clean missing values 🧹✨  
-✅ Analyze data using basic statistics 📊  
-✅ Create colorful visualizations 🎨  
-✅ Creating bar charts, scatter plots, and histograms 🎨  
+✅ Load a dataset 🔍📂
+✅ Clean missing values 🧹✨
+✅ Analyze data using basic statistics 📊
+✅ Create colorful visualizations 🎨
 
 🚀 Next Workshop: Building a Simple AI Model with Data! 🤖
 
