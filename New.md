@@ -85,7 +85,7 @@ data
 
 ###  **Step 3: Run the Code**
 
-▶ **Click Run (▶) and check the output!** You will see a small table with missing values (`NaN`).
+▶ **Click Run (▶) and check the output!** 
 
 ✅ A small table should pop up with some missing values (NaN).
 
@@ -115,7 +115,7 @@ data  # Display the updated table
 
 ###  **Step 5: Run the Code**
 
-▶ **Click Run (▶) and check the output.** Now, there are no missing values! 🎉
+▶ **Click Run (▶) and check the output.** 
 
 ✅ No more NaN values! Everything should now have a meaningful number.
 
@@ -138,7 +138,7 @@ data.describe()  # This provides mean, min, max, and other useful statistics
 
 ### ▶ **Step 7: Run the Code**
 
-▶ **Click Run (▶) to see useful insights like average scores and ages.**
+▶ **Click Run (▶) to check the output.**
 
 
 ✅ Expect to see a table with average, min, max, and other useful stats.
@@ -161,7 +161,7 @@ data.sort_values(by="Score", ascending=False)
 
 ###  **Step 9: Run the Code**
 
-▶ **Click Run (▶) and see students ranked by their scores!**
+▶ **Click Run (▶) to check the output**
 
 ✅ The student with the highest score should now be at the top.
 
@@ -191,7 +191,7 @@ plt.show()  # Show the graph
 
 ###  **Step 11: Run the Code**
 
-▶ **Click Run (▶) and check the colorful bar chart comparing student scores!**
+▶ **Click Run (▶) and check the output.**
 
 ✅ A neat bar chart should appear, making score comparisons much easier.
 
@@ -220,7 +220,7 @@ plt.show()  # Show the graph
 
 ###  **Step 13: Run the Code**
 
-▶ **Click Run (▶) and check the scatter plot to see if older students tend to have higher scores!**
+▶ **Click Run (▶) and check the output**
 
 ✅ A scatter plot should pop up, showing if older students tend to score higher.
 
