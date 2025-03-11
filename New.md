@@ -23,6 +23,7 @@
 ✅ Visualizing Data – Creating charts and graphs for analysis 🎨
 ##
 
+---
 
 ## 📚 **1. Understanding Datasets 🤔**
 
@@ -240,7 +241,7 @@ plt.show()  # Show the graph
 🔗 Additional AI Resources 📚
 - [Google Colab Guide](https://colab.research.google.com/)  
 - [Google Colab Guide Data Visualization](https://colab.research.google.com/notebooks/charts.ipynb#scrollTo=QSMmdrrVLZ-N)  
-- [Discover data analysis](https://learn.microsoft.com/en-us/training/modules/data-analytics-microsoft/)  
+- [Discover Data Analysis](https://learn.microsoft.com/en-us/training/modules/data-analytics-microsoft/)  
 
 🎉 **You did it! Keep exploring AI, and see you at the next workshop!** 🚀
 
