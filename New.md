@@ -68,7 +68,7 @@ Libraries save time and reduce errors by providing tested tools.
 1️⃣ Click **+ Code** in the top left to add a new code cell.\
 2️⃣ Copy and paste the following code into the new code cell:
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67c9ff15-b0bc-8011-9bf6-64eb36c8b88a)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d0e50d-6ddc-8011-b714-79a629804214)
 
 ```python
 # Import the Pandas library to handle data
@@ -104,7 +104,7 @@ data
 1️⃣ Click **+ Code** to add another code cell.\
 2️⃣ Copy and paste the following code:
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67ca0177-bc2c-8011-a31b-58bc14902cff)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d0e579-aab4-8011-a404-5b92dbb2a7e5f)
 ```python
 # Fill missing values with the column average (only for numeric columns)
 data.fillna(data.select_dtypes(include=['number']).mean(), inplace=True)  # Replace NaN with column averages
@@ -127,7 +127,7 @@ data  # Display the updated table
 1️⃣ Click **+ Code** to add another code cell.\
 2️⃣ Copy and paste the following code:
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67ca023e-5cbc-8011-86d4-cf7fd02bb434)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d0e5cc-9a04-8011-8828-29757e2fcb06)
 
 ```python
 # Show basic statistics about the dataset
@@ -148,7 +148,7 @@ data.describe()  # This provides mean, min, max, and other useful statistics
 1️⃣ Click **+ Code** to add another code cell.\
 2️⃣ Copy and paste the following code:
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67ca02af-6660-8011-8f89-c3657819f14c)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d0e632-4734-8011-a444-a7d69812aa9c)
 
 ```python
 # Sort students by their scores in descending order (highest first)
@@ -170,7 +170,7 @@ data.sort_values(by="Score", ascending=False)
 1️⃣ Click **+ Code** to add another code cell.\
 2️⃣ Copy and paste the following code:
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67ca0326-b5e0-8011-82ea-59a5b99468bd)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d0e697-96cc-8011-b33d-79c403a86f8a)
 
 ```python
 # Import visualization libraries
@@ -196,7 +196,7 @@ plt.show()  # Show the graph
 4️⃣ Click **+ Code** to add another code cell.\
 5️⃣ Copy and paste the following code:
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67ca03b5-190c-8011-ba85-941b57b25309)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d0e6de-0af4-8011-a4e7-c50bb51c167b)
 
 ```python
 # Import visualization libraries
