@@ -68,7 +68,7 @@ Libraries save time and reduce errors by providing tested tools.
 1️⃣ Click **+ Code** in the top left to add a new code cell.\
 2️⃣ Copy and paste the following code into the new code cell:
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d0e50d-6ddc-8011-b714-79a629804214)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d11423-42b4-8011-94af-bca7e583a7e4)
 
 ```python
 # Import the Pandas library to handle data
