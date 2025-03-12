@@ -1,27 +1,20 @@
 # 🚀✨ **Workshop 2: 📊 Visualize AI Data!** ✨🚀
 
-# 🎯 **Goal**
+## 🎯 **Goal**
 
 📊 Learn how to **clean, analyze, and visualize** real-world datasets using Python tools like Pandas and Seaborn. No prior experience needed—just bring your **curiosity and creativity**! 🚀
 
 ---
 
-## **📌 What You Will Learn 🧠💡**
+## 📌 What You Will Learn 🧠💡
 
-✅ Understanding Datasets – What datasets are and why they matter 📂
-
-✅ What Are Libraries? – How libraries help process and visualize data 🛠️
-
-✅ Hands-on: Exploring a Real Dataset – Loading and viewing data in Google Colab 🔍
-
-✅ Cleaning the Data – Handling missing values and formatting datasets 🧹
-
-✅ Analyzing the Data – Using statistics to understand datasets 📊
-
-✅ Sorting Data to Find Top Scores – Organizing data for better insights 📈
-
-✅ Visualizing Data – Creating charts and graphs for analysis 🎨
-##
+✅ **Understanding Datasets** – What datasets are and why they matter 📂<br>
+✅ **What Are Libraries?** – How libraries help process and visualize data 🛠️<br>
+✅ **Exploring a Real Dataset** – Loading and viewing data in Google Colab 🔍<br>
+✅ **Cleaning the Data** – Handling missing values and formatting datasets 🧹<br>
+✅ **Analyzing the Data** – Using statistics to understand datasets 📊<br>
+✅ **Sorting Data to Find Top Scores** – Organizing data for better insights 📈<br>
+✅ **Visualizing Data** – Creating charts and graphs for analysis 🎨
 
 ---
 
@@ -93,7 +86,7 @@ data = pd.DataFrame({
 data
 ```
 
-▶ **Click Run (▶) and check the output!** 
+3️⃣ **Click Run (▶) and check the output!** 
 
 ✅ A small table should pop up with some missing values (NaN).
 
@@ -120,7 +113,7 @@ data.fillna(data.select_dtypes(include=['number']).mean(), inplace=True)  # Repl
 data  # Display the updated table
 ```
 
-▶ **Click Run (▶) and check the output.** 
+3️⃣ **Click Run (▶) and check the output.** 
 
 ✅ No more NaN values! Everything should now have a meaningful number.
 
@@ -141,7 +134,7 @@ data  # Display the updated table
 data.describe()  # This provides mean, min, max, and other useful statistics
 ```
 
-▶ **Click Run (▶) to check the output.**
+3️⃣ **Click Run (▶) to check the output.**
 
 
 ✅ Expect to see a table with average, min, max, and other useful stats.
@@ -162,7 +155,7 @@ data.describe()  # This provides mean, min, max, and other useful statistics
 data.sort_values(by="Score", ascending=False)
 ```
 
-▶ **Click Run (▶) to check the output**
+3️⃣ **Click Run (▶) to check the output**
 
 ✅ The student with the highest score should now be at the top.
 
@@ -190,19 +183,16 @@ plt.title("Student Scores")  # Add a title to the chart
 plt.show()  # Show the graph
 ```
 
-▶ **Click Run (▶) and check the output.**
+3️⃣ **Click Run (▶) and check the output.**
 
 ✅ A neat bar chart should appear, making score comparisons much easier.
-
-
----
 
 ## 📊 **Scatter Plot: Finding Patterns**
 
 ###  **Step 7: Add a New Code Cell**
 
-1️⃣ Click **+ Code** to add another code cell.\
-2️⃣ Copy and paste the following code:
+4️⃣ Click **+ Code** to add another code cell.\
+5️⃣ Copy and paste the following code:
 
 🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67ca03b5-190c-8011-ba85-941b57b25309)
 
@@ -217,7 +207,7 @@ plt.title("Age vs. Score")  # Add a title to the chart
 plt.show()  # Show the graph
 ```
 
-▶ **Click Run (▶) and check the output**
+6️⃣ **Click Run (▶) and check the output**
 
 ✅ A scatter plot should pop up, showing if older students tend to score higher.
 
@@ -228,15 +218,12 @@ plt.show()  # Show the graph
 
 🎉 Congratulations! You learned how to:
 
-✅ Load a dataset 🔍📂
+✅ Load a dataset 🔍📂<br>
+✅ Clean missing values 🧹✨<br>
+✅ Analyze data using basic statistics 📊<br>
+✅ Create colorful visualizations 🎨<br>
 
-✅ Clean missing values 🧹✨
-
-✅ Analyze data using basic statistics 📊
-
-✅ Create colorful visualizations 🎨
-
-🚀 Next Workshop: Building a Simple AI Model with Data! 🤖
+🚀 Next Workshop: [🤖 Simple ML Model! ](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/personal-computer-simple-ml)
 
 🔗 Additional AI Resources 📚
 - [Google Colab Guide](https://colab.research.google.com/)  
