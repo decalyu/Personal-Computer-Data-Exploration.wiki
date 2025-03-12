@@ -88,7 +88,7 @@ data
 
 3️⃣ **Click Run (▶) and check the output!** 
 
-✅ A small table should pop up with some missing values (NaN).
+✅ A small table should pop up with some missing values (NaN)🎉
 
 
 🎯Challenge: Modify the dataset by adding at least two more students with their Name, Age, and Score values.
@@ -115,7 +115,7 @@ data  # Display the updated table
 
 3️⃣ **Click Run (▶) and check the output.** 
 
-✅ No more NaN values! Everything should now have a meaningful number.
+✅ No more NaN values! Everything should now have a meaningful number🎉
 
 
 ---
@@ -137,7 +137,7 @@ data.describe()  # This provides mean, min, max, and other useful statistics
 3️⃣ **Click Run (▶) to check the output.**
 
 
-✅ Expect to see a table with average, min, max, and other useful stats.
+✅ Expect to see a table with average, min, max, and other useful stats🎉
 
 ---
 
@@ -157,7 +157,7 @@ data.sort_values(by="Score", ascending=False)
 
 3️⃣ **Click Run (▶) to check the output**
 
-✅ The student with the highest score should now be at the top.
+✅ The student with the highest score should now be at the top🎉
 
 ---
 
@@ -185,7 +185,7 @@ plt.show()  # Show the graph
 
 3️⃣ **Click Run (▶) and check the output.**
 
-✅ A neat bar chart should appear, making score comparisons much easier.
+✅ A neat bar chart should appear, making score comparisons much easier🎉
 
 <img src="https://github.com/user-attachments/assets/a74306fc-e4ab-4238-b3d4-08c5069c4e89" width="350">
 
@@ -211,7 +211,7 @@ plt.show()  # Show the graph
 
 6️⃣ **Click Run (▶) and check the output**
 
-✅ A scatter plot should pop up, showing if older students tend to score higher.
+✅ A scatter plot should pop up, showing if older students tend to score higher🎉
 
 <img src="https://github.com/user-attachments/assets/e11d1571-50bf-422a-a700-11286e630907" width="350">
 
