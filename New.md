@@ -104,7 +104,7 @@ data
 1️⃣ Click **+ Code** to add another code cell.\
 2️⃣ Copy and paste the following code:
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d0e579-aab4-8011-a404-5b92dbb2a7e5f)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d114b8-a10c-8011-90b6-d0d926d484ef)
 ```python
 # Fill missing values with the column average (only for numeric columns)
 data.fillna(data.select_dtypes(include=['number']).mean(), inplace=True)  # Replace NaN with column averages
@@ -127,7 +127,7 @@ data  # Display the updated table
 1️⃣ Click **+ Code** to add another code cell.\
 2️⃣ Copy and paste the following code:
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d0e5cc-9a04-8011-8828-29757e2fcb06)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d11506-359c-8011-9bfa-6fbdef1b9a4f)
 
 ```python
 # Show basic statistics about the dataset
@@ -148,7 +148,7 @@ data.describe()  # This provides mean, min, max, and other useful statistics
 1️⃣ Click **+ Code** to add another code cell.\
 2️⃣ Copy and paste the following code:
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d0e632-4734-8011-a444-a7d69812aa9c)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d11558-66c0-8011-b65c-0a182f029c75)
 
 ```python
 # Sort students by their scores in descending order (highest first)
@@ -170,7 +170,7 @@ data.sort_values(by="Score", ascending=False)
 1️⃣ Click **+ Code** to add another code cell.\
 2️⃣ Copy and paste the following code:
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d0e697-96cc-8011-b33d-79c403a86f8a)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d11592-09a0-8011-91e1-e760be39df24)
 
 ```python
 # Import visualization libraries
@@ -196,7 +196,7 @@ plt.show()  # Show the graph
 4️⃣ Click **+ Code** to add another code cell.\
 5️⃣ Copy and paste the following code:
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d0e6de-0af4-8011-a4e7-c50bb51c167b)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d115c6-76d8-8011-bf4a-a5c71eff8201)
 
 ```python
 # Import visualization libraries
