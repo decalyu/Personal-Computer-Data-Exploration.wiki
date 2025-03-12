@@ -187,6 +187,8 @@ plt.show()  # Show the graph
 
 ✅ A neat bar chart should appear, making score comparisons much easier.
 
+<img src="https://github.com/user-attachments/assets/a74306fc-e4ab-4238-b3d4-08c5069c4e89" width="350">
+
 ## 📊 **Scatter Plot: Finding Patterns**
 
 ###  **Step 2: Add a New Code Cell**
@@ -210,6 +212,8 @@ plt.show()  # Show the graph
 6️⃣ **Click Run (▶) and check the output**
 
 ✅ A scatter plot should pop up, showing if older students tend to score higher.
+
+<img src="https://github.com/user-attachments/assets/e11d1571-50bf-422a-a700-11286e630907" width="350">
 
 ---
 
